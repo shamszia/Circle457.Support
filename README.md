@@ -81,4 +81,10 @@ Distance457 (or SymmetricDistance) 9M Tests <br />
 <img width="932" height="622" alt="65-distance457-9M-tests" src="https://github.com/user-attachments/assets/ffe302ec-b0c8-4510-bedb-94dfd869e627" />
 
 
+## Make a Volunteer Payment
+
+If you find this project helpful, consider supporting its development with a voluntary contribution:
+
+### Local / Direct Transfers (Pakistan)
+* **IBAN:** `PK81MEZN0038010100554386`
 
