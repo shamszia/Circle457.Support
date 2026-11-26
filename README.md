@@ -86,5 +86,5 @@ Distance457 (or SymmetricDistance) 9M Tests <br />
 If you find this project helpful, consider supporting its development with a voluntary contribution:
 
 ### Local / Direct Transfers (Pakistan)
-* **IBAN:** `PK81MEZN0038010100554386`
+**IBAN:** `PK81MEZN0038010100554386`
 
