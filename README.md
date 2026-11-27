@@ -81,10 +81,8 @@ Distance457 (or SymmetricDistance) 9M Tests <br />
 <img width="932" height="622" alt="65-distance457-9M-tests" src="https://github.com/user-attachments/assets/ffe302ec-b0c8-4510-bedb-94dfd869e627" />
 
 
-## Make a Volunteer Payment
-
-If you find this project useful, you may make an optional development services payment.
-
-### Local / Direct Transfers (Pakistan)
-**IBAN:** `PK81MEZN0038010100554386`
+## Make a Volunteer Payment  
+If you find this Circle457 published research resource useful (also supported by nuget libary APIs), you may make an optional support and development services payment.  
+**IBAN**: 'PK81MEZN0038010100554386'  
+**SWIFT/BIC**: 'MEZNPKKA' or 'MEZNPKKAGRD'  
 
